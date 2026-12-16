@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="280" viewBox="0 0 1280 280" fill="none">
+  
+  <style>
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sq {
+      opacity: 1;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: sqLoop 12s infinite ease-in-out;
+      animation-delay: var(--d, 0s);
+    }
+    @keyframes sqLoop {
+      0%, 62% { opacity: 1; transform: scale(1); }
+      70%, 76% { opacity: 0.08; transform: scale(0.35); }
+      84%, 100% { opacity: 1; transform: scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sq, .anim { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+    
+  </style>
+  <rect x="1" y="1" width="1278" height="278" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="2" />
+  
+    <text x="36" y="42" font-size="18" font-weight="700" fill="#A98F8B">$ git log --graph --oneline</text>
+    <line x1="54" y1="80" x2="54" y2="236" stroke="#9A1218" stroke-width="3" stroke-dasharray="4 4" />
+    
+      <g class="sq" style="--d:0.00s">
+        <circle cx="54" cy="80" r="7" fill="#FF5A5E" />
+        <text x="80" y="85" font-size="16" font-weight="700" fill="#FF5A5E">a9f4c21</text>
+        <text x="168" y="85" font-size="16" font-weight="500" fill="#FBF3EC">Building NaVi &amp; scaling automated payment workflows</text>
+        <text x="1235" y="85" font-size="14" fill="#A98F8B" text-anchor="end">HEAD -&gt; main</text>
+      </g>
+
+      <g class="sq" style="--d:0.18s">
+        <circle cx="54" cy="132" r="7" fill="#E1141A" />
+        <text x="80" y="137" font-size="16" font-weight="700" fill="#FF5A5E">8e3b109</text>
+        <text x="168" y="137" font-size="16" font-weight="500" fill="#FBF3EC">Exploring quantitative modeling, statistical inference &amp; AI agents</text>
+        <text x="1235" y="137" font-size="14" fill="#A98F8B" text-anchor="end">This week</text>
+      </g>
+
+      <g class="sq" style="--d:0.36s">
+        <circle cx="54" cy="184" r="7" fill="#E1141A" />
+        <text x="80" y="189" font-size="16" font-weight="700" fill="#FF5A5E">5c1d884</text>
+        <text x="168" y="189" font-size="16" font-weight="500" fill="#FBF3EC">Shipped Tona eFootball tournament platform on Vercel &amp; Firebase</text>
+        <text x="1235" y="189" font-size="14" fill="#A98F8B" text-anchor="end">Last month</text>
+      </g>
+
+      <g class="sq" style="--d:0.54s">
+        <circle cx="54" cy="236" r="7" fill="#E1141A" />
+        <text x="80" y="241" font-size="16" font-weight="700" fill="#FF5A5E">1a00f72</text>
+        <text x="168" y="241" font-size="16" font-weight="500" fill="#FBF3EC">Started coding in Python, HTML/CSS &amp; building real-world apps</text>
+        <text x="1235" y="241" font-size="14" fill="#A98F8B" text-anchor="end">Origin</text>
+      </g>
+  
+</svg>

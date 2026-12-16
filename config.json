@@ -1,0 +1,122 @@
+{
+  "username": "TrumperBee",
+  "displayName": "VICTOR",
+  "role": "Statistics Student & Full-Stack Builder",
+  "location": "Nairobi, Kenya",
+  "about": [
+    {
+      "hash": "a9f4c21",
+      "date": "HEAD -> main",
+      "message": "Building NaVi & scaling automated payment workflows"
+    },
+    {
+      "hash": "8e3b109",
+      "date": "This week",
+      "message": "Exploring quantitative modeling, statistical inference & AI agents"
+    },
+    {
+      "hash": "5c1d884",
+      "date": "Last month",
+      "message": "Shipped Tona eFootball tournament platform on Vercel & Firebase"
+    },
+    {
+      "hash": "1a00f72",
+      "date": "Origin",
+      "message": "Started coding in Python, HTML/CSS & building real-world apps"
+    }
+  ],
+  "stack": [
+    "Python",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "HTML5",
+    "CSS3",
+    "Firebase",
+    "Git",
+    "GitHub",
+    "Vercel",
+    "Render",
+    "Linux",
+    "R",
+    "Android"
+  ],
+  "projects": [
+    {
+      "name": "Tona",
+      "url": "https://github.com/TrumperBee/Tona",
+      "description": "Web-based eFootball tournament engine with automated pots, fixtures, and live standings.",
+      "language": "JavaScript",
+      "langColor": "#f1e05a",
+      "tags": ["Next.js", "Firebase", "Vercel"]
+    },
+    {
+      "name": "PulseGrid",
+      "url": "https://github.com/TrumperBee/PulseGrid",
+      "description": "Cross-platform mobile & cloud telemetry system backed by Firestore and Render.",
+      "language": "TypeScript",
+      "langColor": "#3178c6",
+      "tags": ["Android", "Firestore", "Cloud"]
+    },
+    {
+      "name": "AEGIS Assistant",
+      "url": "https://github.com/TrumperBee",
+      "description": "Real-time voice & web-enabled AI assistant built on LiveKit Cloud.",
+      "language": "Python",
+      "langColor": "#3572A5",
+      "tags": ["AI", "LiveKit", "Python"]
+    },
+    {
+      "name": "NaVi Mobility",
+      "url": "https://github.com/TrumperBee",
+      "description": "Dual-mode urban transport and navigation app designed for seamless routing.",
+      "language": "TypeScript",
+      "langColor": "#3178c6",
+      "tags": ["Mobile", "Maps", "Navigation"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@TrumperBee",
+      "url": "https://github.com/TrumperBee",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "Victor Ochieng",
+      "url": "https://linkedin.com",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Instagram",
+      "handle": "@trumperbee",
+      "url": "https://instagram.com",
+      "icon": "instagram"
+    },
+    {
+      "label": "Email",
+      "handle": "Contact Me",
+      "url": "mailto:victor@example.com",
+      "icon": "gmail"
+    }
+  ],
+  "theme": {
+    "light": {
+      "bg": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "subtext": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "bg": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "subtext": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}

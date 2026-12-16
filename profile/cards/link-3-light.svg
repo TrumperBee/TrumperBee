@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="84" viewBox="0 0 300 84" fill="none">
+  
+  <style>
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sq {
+      opacity: 1;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: sqLoop 12s infinite ease-in-out;
+      animation-delay: var(--d, 0s);
+    }
+    @keyframes sqLoop {
+      0%, 62% { opacity: 1; transform: scale(1); }
+      70%, 76% { opacity: 0.08; transform: scale(0.35); }
+      84%, 100% { opacity: 1; transform: scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sq, .anim { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+    
+  </style>
+  <rect x="1" y="1" width="298" height="82" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2" />
+  
+    <g class="sq" style="--d:0.24s">
+      <rect x="20" y="20" width="44" height="44" rx="10" fill="#F7C6BF" />
+      <g transform="translate(30, 30)">
+        <path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#9A0B10" />
+      </g>
+      <text x="80" y="39" font-size="16" font-weight="700" fill="#1E0B0C">Email</text>
+      <text x="80" y="59" font-size="13" fill="#7A5E5A">Contact Me</text>
+    </g>
+  
+</svg>

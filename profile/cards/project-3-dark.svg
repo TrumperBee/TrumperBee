@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="210" viewBox="0 0 630 210" fill="none">
+  
+  <style>
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sq {
+      opacity: 1;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: sqLoop 12s infinite ease-in-out;
+      animation-delay: var(--d, 0s);
+    }
+    @keyframes sqLoop {
+      0%, 62% { opacity: 1; transform: scale(1); }
+      70%, 76% { opacity: 0.08; transform: scale(0.35); }
+      84%, 100% { opacity: 1; transform: scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sq, .anim { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+    
+  </style>
+  <rect x="1" y="1" width="628" height="208" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="2" />
+  
+    <rect class="sq" style="--d:0.30s" x="32" y="32" width="14" height="14" rx="3" fill="#FF5A5E" />
+    <text x="56" y="45" font-size="20" font-weight="700" fill="#FBF3EC">NaVi Mobility</text>
+    <circle cx="515" cy="39" r="6" fill="#3178c6" />
+    <text x="528" y="44" font-size="13" font-weight="600" fill="#A98F8B">TypeScript</text>
+    <text x="32" y="86" font-size="15" fill="#A98F8B">Dual-mode urban transport and navigation app designed</text>
+    <text x="32" y="110" font-size="15" fill="#A98F8B">for seamless routing.</text>
+    
+    <g transform="translate(32, 154)">
+      <rect width="102" height="26" rx="6" fill="#5A0D12" />
+      <text x="51" y="17" font-size="12" font-weight="600" fill="#FBF3EC" text-anchor="middle">Mobile</text>
+    </g>
+    <g transform="translate(144, 154)">
+      <rect width="102" height="26" rx="6" fill="#5A0D12" />
+      <text x="51" y="17" font-size="12" font-weight="600" fill="#FBF3EC" text-anchor="middle">Maps</text>
+    </g>
+    <g transform="translate(256, 154)">
+      <rect width="102" height="26" rx="6" fill="#5A0D12" />
+      <text x="51" y="17" font-size="12" font-weight="600" fill="#FBF3EC" text-anchor="middle">Navigation</text>
+    </g>
+  
+</svg>

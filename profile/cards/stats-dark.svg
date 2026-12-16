@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="340" viewBox="0 0 630 340" fill="none">
+  
+  <style>
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sq {
+      opacity: 1;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: sqLoop 12s infinite ease-in-out;
+      animation-delay: var(--d, 0s);
+    }
+    @keyframes sqLoop {
+      0%, 62% { opacity: 1; transform: scale(1); }
+      70%, 76% { opacity: 0.08; transform: scale(0.35); }
+      84%, 100% { opacity: 1; transform: scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sq, .anim { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+    
+  </style>
+  <rect x="1" y="1" width="628" height="338" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="2" />
+  
+    <text x="32" y="40" font-size="18" font-weight="700" fill="#A98F8B">GITHUB METRICS</text>
+    <g transform="translate(510, 24)">
+    <rect width="92" height="20" rx="4" fill="#5A0D12" />
+    <text x="46" y="14" font-size="10" font-weight="600" fill="#FBF3EC" text-anchor="middle">Sample data</text>
+  </g>
+    
+      <rect class="sq" style="--d:0.00s" x="56" y="265" width="64" height="15" rx="4" fill="#5A0D12" />
+<rect class="sq" style="--d:0.04s" x="56" y="246" width="64" height="15" rx="4" fill="#5A0D12" />
+<rect class="sq" style="--d:0.08s" x="56" y="227" width="64" height="15" rx="4" fill="#5A0D12" />
+<rect class="sq" style="--d:0.12s" x="56" y="208" width="64" height="15" rx="4" fill="#9A1218" />
+<rect class="sq" style="--d:0.16s" x="56" y="189" width="64" height="15" rx="4" fill="#9A1218" />
+<rect class="sq" style="--d:0.20s" x="56" y="170" width="64" height="15" rx="4" fill="#E1141A" />
+<rect class="sq" style="--d:0.24s" x="56" y="151" width="64" height="15" rx="4" fill="#E1141A" />
+<rect class="sq" style="--d:0.28s" x="56" y="132" width="64" height="15" rx="4" fill="#E1141A" />
+<rect class="sq" style="--d:0.32s" x="56" y="113" width="64" height="15" rx="4" fill="#FF5A5E" />
+      <text x="88" y="86" font-size="16" font-weight="700" fill="#FBF3EC" text-anchor="middle">428</text>
+      <text x="88" y="306" font-size="13" font-weight="600" fill="#A98F8B" text-anchor="middle">Commits</text>
+    
+
+      <rect class="sq" style="--d:0.10s" x="168" y="265" width="64" height="15" rx="4" fill="#5A0D12" />
+<rect class="sq" style="--d:0.14s" x="168" y="246" width="64" height="15" rx="4" fill="#5A0D12" />
+<rect class="sq" style="--d:0.18s" x="168" y="227" width="64" height="15" rx="4" fill="#5A0D12" />
+<rect class="sq" style="--d:0.22s" x="168" y="208" width="64" height="15" rx="4" fill="#9A1218" />
+<rect class="sq" style="--d:0.26s" x="168" y="189" width="64" height="15" rx="4" fill="#9A1218" />
+<rect class="sq" style="--d:0.30s" x="168" y="170" width="64" height="15" rx="4" fill="#E1141A" />
+      <text x="200" y="143" font-size="16" font-weight="700" fill="#FBF3EC" text-anchor="middle">34</text>
+      <text x="200" y="306" font-size="13" font-weight="600" fill="#A98F8B" text-anchor="middle">PRs</text>
+    
+
+      <rect class="sq" style="--d:0.20s" x="280" y="265" width="64" height="15" rx="4" fill="#5A0D12" />
+<rect class="sq" style="--d:0.24s" x="280" y="246" width="64" height="15" rx="4" fill="#5A0D12" />
+<rect class="sq" style="--d:0.28s" x="280" y="227" width="64" height="15" rx="4" fill="#5A0D12" />
+<rect class="sq" style="--d:0.32s" x="280" y="208" width="64" height="15" rx="4" fill="#9A1218" />
+<rect class="sq" style="--d:0.36s" x="280" y="189" width="64" height="15" rx="4" fill="#9A1218" />
+      <text x="312" y="162" font-size="16" font-weight="700" fill="#FBF3EC" text-anchor="middle">19</text>
+      <text x="312" y="306" font-size="13" font-weight="600" fill="#A98F8B" text-anchor="middle">Issues</text>
+    
+
+      <rect class="sq" style="--d:0.30s" x="392" y="265" width="64" height="15" rx="4" fill="#5A0D12" />
+<rect class="sq" style="--d:0.34s" x="392" y="246" width="64" height="15" rx="4" fill="#5A0D12" />
+<rect class="sq" style="--d:0.38s" x="392" y="227" width="64" height="15" rx="4" fill="#5A0D12" />
+<rect class="sq" style="--d:0.42s" x="392" y="208" width="64" height="15" rx="4" fill="#9A1218" />
+<rect class="sq" style="--d:0.46s" x="392" y="189" width="64" height="15" rx="4" fill="#9A1218" />
+<rect class="sq" style="--d:0.50s" x="392" y="170" width="64" height="15" rx="4" fill="#E1141A" />
+      <text x="424" y="143" font-size="16" font-weight="700" fill="#FBF3EC" text-anchor="middle">62</text>
+      <text x="424" y="306" font-size="13" font-weight="600" fill="#A98F8B" text-anchor="middle">Stars</text>
+    
+
+      <rect class="sq" style="--d:0.40s" x="504" y="265" width="64" height="15" rx="4" fill="#5A0D12" />
+<rect class="sq" style="--d:0.44s" x="504" y="246" width="64" height="15" rx="4" fill="#5A0D12" />
+<rect class="sq" style="--d:0.48s" x="504" y="227" width="64" height="15" rx="4" fill="#5A0D12" />
+<rect class="sq" style="--d:0.52s" x="504" y="208" width="64" height="15" rx="4" fill="#9A1218" />
+<rect class="sq" style="--d:0.56s" x="504" y="189" width="64" height="15" rx="4" fill="#9A1218" />
+      <text x="536" y="162" font-size="16" font-weight="700" fill="#FBF3EC" text-anchor="middle">18</text>
+      <text x="536" y="306" font-size="13" font-weight="600" fill="#A98F8B" text-anchor="middle">Repos</text>
+    
+  
+</svg>

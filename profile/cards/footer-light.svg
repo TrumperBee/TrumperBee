@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="110" viewBox="0 0 1280 110" fill="none">
+  
+  <style>
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sq {
+      opacity: 1;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: sqLoop 12s infinite ease-in-out;
+      animation-delay: var(--d, 0s);
+    }
+    @keyframes sqLoop {
+      0%, 62% { opacity: 1; transform: scale(1); }
+      70%, 76% { opacity: 0.08; transform: scale(0.35); }
+      84%, 100% { opacity: 1; transform: scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sq, .anim { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+    
+  </style>
+  <rect x="1" y="1" width="1278" height="108" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2" />
+  
+    <text x="36" y="61" font-size="18" font-weight="700" fill="#1E0B0C">$ git push origin main</text>
+    <rect class="sq" style="--d:0.00s" x="340" y="44" width="18" height="22" rx="4" fill="#F7C6BF" />
+<rect class="sq" style="--d:0.04s" x="364" y="44" width="18" height="22" rx="4" fill="#F7C6BF" />
+<rect class="sq" style="--d:0.08s" x="388" y="44" width="18" height="22" rx="4" fill="#F7C6BF" />
+<rect class="sq" style="--d:0.12s" x="412" y="44" width="18" height="22" rx="4" fill="#F7C6BF" />
+<rect class="sq" style="--d:0.16s" x="436" y="44" width="18" height="22" rx="4" fill="#F7C6BF" />
+<rect class="sq" style="--d:0.20s" x="460" y="44" width="18" height="22" rx="4" fill="#F7C6BF" />
+<rect class="sq" style="--d:0.24s" x="484" y="44" width="18" height="22" rx="4" fill="#F08A80" />
+<rect class="sq" style="--d:0.28s" x="508" y="44" width="18" height="22" rx="4" fill="#F08A80" />
+<rect class="sq" style="--d:0.32s" x="532" y="44" width="18" height="22" rx="4" fill="#F08A80" />
+<rect class="sq" style="--d:0.36s" x="556" y="44" width="18" height="22" rx="4" fill="#F08A80" />
+<rect class="sq" style="--d:0.40s" x="580" y="44" width="18" height="22" rx="4" fill="#F08A80" />
+<rect class="sq" style="--d:0.44s" x="604" y="44" width="18" height="22" rx="4" fill="#F08A80" />
+<rect class="sq" style="--d:0.48s" x="628" y="44" width="18" height="22" rx="4" fill="#E1141A" />
+<rect class="sq" style="--d:0.52s" x="652" y="44" width="18" height="22" rx="4" fill="#E1141A" />
+<rect class="sq" style="--d:0.56s" x="676" y="44" width="18" height="22" rx="4" fill="#E1141A" />
+<rect class="sq" style="--d:0.60s" x="700" y="44" width="18" height="22" rx="4" fill="#E1141A" />
+<rect class="sq" style="--d:0.64s" x="724" y="44" width="18" height="22" rx="4" fill="#E1141A" />
+<rect class="sq" style="--d:0.68s" x="748" y="44" width="18" height="22" rx="4" fill="#E1141A" />
+<rect class="sq" style="--d:0.72s" x="772" y="44" width="18" height="22" rx="4" fill="#9A0B10" />
+<rect class="sq" style="--d:0.76s" x="796" y="44" width="18" height="22" rx="4" fill="#9A0B10" />
+<rect class="sq" style="--d:0.80s" x="820" y="44" width="18" height="22" rx="4" fill="#9A0B10" />
+<rect class="sq" style="--d:0.84s" x="844" y="44" width="18" height="22" rx="4" fill="#9A0B10" />
+<rect class="sq" style="--d:0.88s" x="868" y="44" width="18" height="22" rx="4" fill="#9A0B10" />
+<rect class="sq" style="--d:0.92s" x="892" y="44" width="18" height="22" rx="4" fill="#9A0B10" />
+    <text x="1244" y="61" font-size="17" font-weight="700" fill="#9A0B10" text-anchor="end">Everything up-to-date ✓</text>
+  
+</svg>
