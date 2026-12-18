@@ -63,7 +63,7 @@
 <rect class="sq" style="--d:0.444s" x="204" y="144" width="20" height="20" rx="4" fill="#FF5A5E" />
 <rect class="sq" style="--d:0.456s" x="228" y="144" width="20" height="20" rx="4" fill="#FF5A5E" />
 <rect class="sq" style="--d:0.468s" x="252" y="144" width="20" height="20" rx="4" fill="#FF5A5E" />
-<rect class="sq" style="--d:0.480s" x="36" y="168" width="20" height="20" rx="4" fill="#FF5A5E" />
+<rect class="sq" style="--d:0.480s" x="36" y="168" width="20" height="20" rx="4" fill="#E1141A" />
 <rect class="sq" style="--d:0.492s" x="60" y="168" width="20" height="20" rx="4" fill="#E1141A" />
 <rect class="sq" style="--d:0.504s" x="84" y="168" width="20" height="20" rx="4" fill="#E1141A" />
 <rect class="sq" style="--d:0.516s" x="108" y="168" width="20" height="20" rx="4" fill="#E1141A" />
@@ -92,7 +92,7 @@
 <rect class="sq" style="--d:0.792s" x="180" y="216" width="20" height="20" rx="4" fill="#E1141A" />
 <rect class="sq" style="--d:0.804s" x="204" y="216" width="20" height="20" rx="4" fill="#E1141A" />
 <rect class="sq" style="--d:0.816s" x="228" y="216" width="20" height="20" rx="4" fill="#E1141A" />
-<rect class="sq" style="--d:0.828s" x="252" y="216" width="20" height="20" rx="4" fill="#9A1218" />
+<rect class="sq" style="--d:0.828s" x="252" y="216" width="20" height="20" rx="4" fill="#E1141A" />
 <rect class="sq" style="--d:0.840s" x="36" y="240" width="20" height="20" rx="4" fill="#9A1218" />
 <rect class="sq" style="--d:0.852s" x="60" y="240" width="20" height="20" rx="4" fill="#9A1218" />
 <rect class="sq" style="--d:0.864s" x="84" y="240" width="20" height="20" rx="4" fill="#9A1218" />
@@ -127,19 +127,19 @@
       <g transform="translate(310, 96)">
         <rect width="16" height="16" rx="4" fill="#FF5A5E" />
         <text x="26" y="13" font-size="15" font-weight="700" fill="#FBF3EC">TypeScript</text>
-        <text x="285" y="13" font-size="15" font-weight="600" fill="#A98F8B" text-anchor="end">41%</text>
+        <text x="285" y="13" font-size="15" font-weight="600" fill="#A98F8B" text-anchor="end">40%</text>
       </g>
 
       <g transform="translate(310, 144)">
         <rect width="16" height="16" rx="4" fill="#E1141A" />
         <text x="26" y="13" font-size="15" font-weight="700" fill="#FBF3EC">JavaScript</text>
-        <text x="285" y="13" font-size="15" font-weight="600" fill="#A98F8B" text-anchor="end">28%</text>
+        <text x="285" y="13" font-size="15" font-weight="600" fill="#A98F8B" text-anchor="end">30%</text>
       </g>
 
       <g transform="translate(310, 192)">
         <rect width="16" height="16" rx="4" fill="#9A1218" />
         <text x="26" y="13" font-size="15" font-weight="700" fill="#FBF3EC">Dart</text>
-        <text x="285" y="13" font-size="15" font-weight="600" fill="#A98F8B" text-anchor="end">20%</text>
+        <text x="285" y="13" font-size="15" font-weight="600" fill="#A98F8B" text-anchor="end">19%</text>
       </g>
 
       <g transform="translate(310, 240)">
