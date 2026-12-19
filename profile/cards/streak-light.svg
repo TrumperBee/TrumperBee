@@ -386,6 +386,7 @@
 <rect class="sq" style="--d:0.612s" x="877.5" y="134" width="13" height="15" rx="3" fill="#F7C6BF" />
 <rect class="sq" style="--d:0.612s" x="877.5" y="154" width="13" height="15" rx="3" fill="#F7C6BF" />
 <rect class="sq" style="--d:0.612s" x="877.5" y="174" width="13" height="15" rx="3" fill="#F7C6BF" />
+<rect class="sq" style="--d:0.612s" x="877.5" y="194" width="13" height="15" rx="3" fill="#F1E2DD" />
     <line x1="920" y1="54" x2="920" y2="220" stroke="#EAD3CC" stroke-width="2" />
     <g transform="translate(950, 74)">
       <text y="16" font-size="13" font-weight="600" fill="#7A5E5A">TOTAL CONTRIBUTIONS</text>
